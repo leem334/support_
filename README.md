@@ -1,9 +1,9 @@
-# Flappy Wings Go support_
+# Invader Rush support_
 Support Page Content
 
-Flappy Wings Go – Support
+Invader Rush  – Support
 
-Welcome to the support page for Flappy Wings Go.
+Welcome to the support page for Invader Rush.
 
 If you are experiencing issues with the game or have questions, please contact us and we will be happy to help.
 
@@ -17,7 +17,7 @@ Ads not loading
 	•	Ensure your device is connected to the internet.
 
 Gameplay questions
-	•	Tap the screen to flap your wings and avoid obstacles.
+	•	Tap the screen to fly and avoid obstacles.
 	•	Try to beat your highest score.
 
 Contact Support
@@ -30,8 +30,8 @@ We usually respond within 48 hours.
 
 App Information
 
-App Name: Flappy Wings Go
+App Name: Invader Rush 
 Category: Arcade Game
 Platform: iOS
 
-Thank you for playing Flappy Wings Go!
+Thank you for playing Invader Rush !
